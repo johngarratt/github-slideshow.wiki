@@ -228,7 +228,8 @@ Hint: Ask [chat.shopify.io](http://chat.shopify.io/) what running locally means 
 
 
 <details open><summary>Hello</summary><blockquote>
-  <details><summary>World - click me to open</summary><blockquote>
+  <details><summary>```diff
++ World - click me to open```</summary><blockquote>
     :smile:
   </blockquote></details>
   <details open><summary>World</summary><blockquote>
