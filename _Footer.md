@@ -15,7 +15,7 @@ Prepare yourself for a journey of challenges, learning and untold rewards for th
 <summary><strong>Module 1: Build your boat - Setting up your Developer tools at Shopify</strong></summary>
 <br>
 <details>
-<summary><strong>Step 1: Set up you Shopify GitHub account</strong></summary>
+* <summary><strong>Step 1: Set up you Shopify GitHub account</strong></summary>
 
 > 💭 What if I don’t write code in my day to day work?<br>
 > Everyone at Shopify should have a GitHub account, not just people writing code! A GitHub account lets you participate in important discussions about how our products are changing on a day-to-day basis.
