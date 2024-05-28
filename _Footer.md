@@ -35,7 +35,7 @@ Prepare yourself for a journey of challenges, learning and untold rewards for th
 **Visual Studio Code (VS Code for short)** is Shopify's code editor of choice. 
 
 > 💭 What is a code editor?<br>
-> Great question! Code editors are text editor programs designed specifically for editing source code of computer programs.
+>> Great question! Code editors are text editor programs designed specifically for editing source code of computer programs.
 
 **Instructions**
 1. Open the **Self Service app**.
