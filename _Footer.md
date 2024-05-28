@@ -235,3 +235,9 @@ Hint: Ask [chat.shopify.io](http://chat.shopify.io/) what running locally means 
     :smile:
   </blockquote></details>
 </blockquote></details>
+
+
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
